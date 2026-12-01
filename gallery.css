@@ -180,6 +180,33 @@ main {
 .lb-prev  { left: 8px;  top: 40%; }
 .lb-next  { right: 8px; top: 40%; }
 
+@font-face {
+  font-family: "Titlekai";
+  src: url("fonts/kaiti.ttf") format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "TitleSim";
+  src: url("fonts/simsun.ttf") format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "TitleTimes";
+  src: url("fonts/times-roman.otf") format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "TitleMincho";
+  src: url("fonts/msmincho.ttf") format("truetype");
+  font-display: swap;
+}
+
+/* ===== タイトルのフォント（作品ごと） ===== */
+.gallery-item figcaption { font-family: "TitleMincho", serif; }  /* 日本語：ソンごん・御釜 */
+.font-kai figcaption     { font-family: "TitleKai", serif; }     /* 中国語 楷 */
+.font-sim figcaption     { font-family: "TitleSim", serif; }     /* 中国語 */
+.font-times figcaption   { font-family: "TitleTimes", serif; }   /* 英語 */
+
 /* ===== スマホ：写真を1枚ずつ縦に並べる ===== */
 @media (max-width: 600px) {
   .gallery {
