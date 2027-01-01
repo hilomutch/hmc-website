@@ -205,6 +205,87 @@ footer {
 
 .site-menu a:hover { opacity: 0.7; }
 
+/* ===== 中国語ページの基本フォント ===== */
+.cn {
+  font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+}
+
+/* ===== スクロールできるページ（家庭教師紹介など） ===== */
+body.scroll { overflow: auto; }
+body.scroll footer { position: static; padding: 24px 0; }
+
+/* ===== 家庭教師の紹介 ===== */
+.tutor {
+  min-height: 100vh;
+  padding: 88px 20px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tutor-logo {
+  margin-bottom: 24px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.8rem;
+  font-weight: bold;
+  letter-spacing: 0.2em;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+}
+
+.tutor-card {
+  width: 100%;
+  max-width: 640px;
+  padding: 40px 32px;
+  background: rgba(0, 0, 0, 0.55);         /* 写真の上に暗い板を重ねて読みやすく */
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  line-height: 1.9;
+}
+
+.tutor-title {
+  text-align: center;
+  font-size: clamp(1.6rem, 5vw, 2.2rem);
+  letter-spacing: 0.1em;
+}
+
+.tutor-lead {
+  margin-top: 8px;
+  text-align: center;
+  opacity: 0.9;
+}
+
+.tutor-list {
+  list-style: none;
+  margin: 32px 0;
+  padding: 20px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.tutor-list li {
+  position: relative;
+  padding: 6px 0 6px 1.2em;
+}
+
+.tutor-list li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+}
+
+.tutor-contact {
+  margin-top: 24px;
+  text-align: center;
+  font-weight: bold;
+}
+
+@media (max-width: 480px) {
+  .tutor-card { padding: 28px 20px; }
+}
+
 /* ===== スマホでは2×2に ===== */
 @media (max-width: 480px) {
   .sns-list {
