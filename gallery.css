@@ -211,6 +211,12 @@ main {
 .font-kai .d-desc   { font-family: "TitleTimes", "TitleKai", serif; }     /* 中国語の作品 */
 .font-times .d-desc { font-family: "TitleTimes", serif; }                 /* 英語の作品 */
 
+/* 「下記のメールにて…」の案内 */
+.tutor-guide {
+  margin-top: 28px;
+  text-align: center;
+  font-weight: bold;
+}
 
 /* ===== スマホ：写真を1枚ずつ縦に並べる ===== */
 @media (max-width: 600px) {
