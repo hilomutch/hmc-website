@@ -206,6 +206,11 @@ main {
 .font-kai figcaption     { font-family: "TitleKai", serif; }     /* 中国語 楷 */
 .font-sim figcaption     { font-family: "TitleSim", serif; }     /* 中国語 */
 .font-times figcaption   { font-family: "TitleTimes", serif; }   /* 英語 */
+/* ===== 紹介文のフォント（作品ごと） ===== */
+.d-desc             { font-family: "TitleTimes", "TitleMincho", serif; }  /* 基本：英語＋日本語 */
+.font-kai .d-desc   { font-family: "TitleTimes", "TitleKai", serif; }     /* 中国語の作品 */
+.font-times .d-desc { font-family: "TitleTimes", serif; }                 /* 英語の作品 */
+
 
 /* ===== スマホ：写真を1枚ずつ縦に並べる ===== */
 @media (max-width: 600px) {

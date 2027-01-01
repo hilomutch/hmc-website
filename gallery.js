@@ -36,6 +36,7 @@ function show(index) {
   setRow(lbDate,  getText(item, ".d-date"));
   setRow(lbPlace, getText(item, ".d-place"));
   lbDesc.innerHTML = desc ? desc.innerHTML : "";
+  if (desc) lbDesc.style.fontFamily = getComputedStyle(desc).fontFamily;
   lbOrig.href = link.href;
   lightbox.scrollTop = 0;
 }
